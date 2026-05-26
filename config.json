@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cachevync",
+        "uuid": 9155892,
+        "checksum": "fcayfa"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
